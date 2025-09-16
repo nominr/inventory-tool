@@ -1,0 +1,101 @@
+.add-item-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: "Segoe UI", "Inter", sans-serif;
+}
+
+.add-item-container h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 40px;
+  align-items: flex-start;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+form input,
+form select {
+  padding: 8px 10px;
+  font-size: 0.95rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.form-actions {
+  grid-column: span 2;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+form button {
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.2s ease;
+}
+
+form button[type="submit"] {
+  background-color: #28a745;
+  color: #fff;
+}
+
+form button[type="submit"]:hover {
+  background-color: #218838;
+}
+
+form button[type="button"] {
+  background-color: #6c757d;
+  color: #fff;
+}
+
+form button[type="button"]:hover {
+  background-color: #5a6268;
+}
+
+.error-message {
+  color: red;
+  margin-bottom: 10px;
+  font-weight: 500;
+  grid-column: span 2;
+}
+
+@media (max-width: 600px) {
+  form {
+    grid-template-columns: 1fr; 
+    gap: 16px;
+  }
+
+  .form-actions {
+    grid-column: span 1;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  form button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,120 @@
+.archived-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: "Segoe UI", "Inter", sans-serif;
+}
+
+.archived-container h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.archived-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.archived-table th,
+.archived-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.archived-table th {
+  background-color: #f9f9f9;
+  font-weight: 600;
+  color: #555;
+}
+
+.archived-table tbody tr:hover {
+  background-color: #f5f7fa;
+}
+
+.view-button {
+  padding: 6px 12px;
+  background-color: #4f4e85;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-family: inherit;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.view-button:hover {
+  background-color: #0069d9;
+}
+
+.error-message {
+  color: red;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+/* ✅ Mobile Responsiveness */
+@media (max-width: 768px) {
+  .archived-table {
+    display: block;
+    width: 100%;
+    border: none;
+  }
+
+  .archived-table thead {
+    display: none;
+  }
+
+  .archived-table tbody tr {
+    display: block;
+    margin-bottom: 24px;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  }
+
+  .archived-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95rem;
+  }
+
+  .archived-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #333;
+    margin-right: 10px;
+    min-width: 100px;
+    flex-shrink: 0;
+  }
+
+  .archived-table td:last-child {
+    border-bottom: none;
+  }
+
+  .view-button {
+    margin-top: 6px;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+.archived-container {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  margin-bottom: 24px;
+}
